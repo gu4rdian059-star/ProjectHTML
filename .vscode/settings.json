@@ -1,0 +1,9 @@
+{
+  "css.validate": false,
+  "css.lint.unknownAtRules": "ignore",
+  "css.lint.validProperties": [],
+  "css.customData": [".vscode/css-custom-data.json"],
+  "css.completion.completePropertyWithSemicolon": true,
+  "css.lint.unknownVendorSpecificProperties": "ignore",
+  "stylelint.enable": false
+}
